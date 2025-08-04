@@ -1,0 +1,57 @@
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fdf6e3;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-pixels.png');
+    color: #7a2e1c;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    border: 4px dashed #d6a57c;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+    background-color: #fff8e7;
+    border-radius: 12px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #b33f00;
+    margin-bottom: 10px;
+}
+
+.job {
+    margin: 20px 0;
+    padding: 10px;
+    border: 2px solid #d8b6a4;
+    background-color: #fffdf5;
+    border-radius: 8px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #c66f48;
+    color: white;
+    font-size: 1em;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a65435;
+}
+
+#student-editor {
+    margin-top: 30px;
+    text-align: center;
+}

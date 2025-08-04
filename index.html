@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Today's Helpers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Today's Helpers</h1>
+        <div id="job-assignments">
+            <div class="job">
+                <h2>🍎 Line Leader</h2>
+                <p id="line-leader">--</p>
+            </div>
+            <div class="job">
+                <h2>🛒 Cart Monitors</h2>
+                <ul id="cart-monitors"></ul>
+            </div>
+            <div class="job">
+                <h2>🧽 Table Cleanup</h2>
+                <ul id="table-cleaners"></ul>
+            </div>
+        </div>
+        <button onclick="assignJobs()">Assign Jobs</button>
+        <div id="student-editor">
+            <h3>Student List (one per line)</h3>
+            <textarea id="student-list" rows="10" cols="30"></textarea>
+            <button onclick="saveStudents()">Save Students</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
